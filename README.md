@@ -6,8 +6,11 @@ Trabalho Faculdade Uninassau
 Protótipo desenvolvido para a disciplina de **Redes Neurais Artificiais** com o objetivo de classificar mensagens de texto entre **Normal** e **Spam** utilizando técnicas de Processamento de Linguagem Natural (PLN).
 
 ## Integrantes
-- **Gustavo Felipe Silva Oliveira**
-- **Artur Barbosa**
+- **Gustavo Felipe Silva**
+- **Allysandrus Barbosa**
+- **Leandro Costa**
+- **Arlley Alisson**
+- **Nathan Pereira**
 
 ## Descrição do Problema
 Mensagens indesejadas (spam, phishing e golpes) geram sobrecarga para usuários e sistemas de comunicação. O sistema desenvolvido recebe uma mensagem de texto como entrada e retorna a classificação binária indicando se o conteúdo é **Normal** ou **Spam**, acompanhada da probabilidade estimada pelo modelo.
